@@ -20,4 +20,5 @@ swagger.json
 swagger.yaml
 
 # Debug folder
-.vscode
+config.bat
+node_modules
